@@ -9,6 +9,10 @@ const resumeSchema = new mongoose.Schema(
     },
 
     personalInfo: {
+      photo: {
+        type: String,
+        default: "",
+      },
       name: String,
       email: String,
       phone: String,
