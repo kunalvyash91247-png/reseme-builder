@@ -1,0 +1,16 @@
+button{
+    background: linear-gradient(90deg,#2563eb,#6a11cb);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.03);
+    box-shadow:0 8px 20px rgba(37,99,235,.3);
+}

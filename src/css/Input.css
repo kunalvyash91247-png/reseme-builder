@@ -1,0 +1,44 @@
+.input-group {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  transition: 0.3s;
+}
+
+.input-group:hover,
+.input-group:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 10px rgba(37,99,235,.2);
+}
+
+.input-icon {
+  padding: 0 14px;
+  color: #2563eb;
+  font-size: 20px;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 14px 14px 14px 0;
+  outline: none;
+  font-size: 15px;
+}
+
+
+.input-error {
+  border: 2px solid #ef4444;
+}
+
+.input-error .input-icon {
+  color: #ef4444;
+}
+
+.input-error input::placeholder {
+  color: #ef4444;
+}
